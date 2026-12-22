@@ -1,38 +1,19 @@
 {
-  "generated_at": "2026-12-22T03:58:29Z",
+  "generated_at": "2026-12-22T11:46:08Z",
   "method": "faketls-handshake",
   "note": "访问速率（TCP 建连 + FakeTLS 握手往返）最快的前 40 个代理",
   "stats": {
-    "tested": 1037,
-    "alive": 945,
-    "verified": 564,
-    "fastest_ms": 62.8,
-    "median_ms": 351.6,
+    "tested": 1022,
+    "alive": 928,
+    "verified": 540,
+    "fastest_ms": 19.1,
+    "median_ms": 474.5,
     "sources": {
-      "tgmtproxy": 849,
+      "tgmtproxy": 848,
       "dubblebyte": 200
     }
   },
   "proxies": [
-    {
-      "server": "156.229.160.116",
-      "port": 5203,
-      "secret": "eea09f796ed6891c5b7afb9d9019e9a350617a7572652e6d6963726f736f66742e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 62.8,
-      "connect_ms": 31.0,
-      "tls_ms": 31.7,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 1,
-      "link": "https://t.me/proxy?server=156.229.160.116&port=5203&secret=eea09f796ed6891c5b7afb9d9019e9a350617a7572652e6d6963726f736f66742e636f6d"
-    },
     {
       "server": "192.129.251.229",
       "port": 8443,
@@ -43,14 +24,33 @@
       "alive": true,
       "verified": true,
       "mode": "faketls",
-      "latency_ms": 63.0,
-      "connect_ms": 31.6,
-      "tls_ms": 31.4,
+      "latency_ms": 19.1,
+      "connect_ms": 10.4,
+      "tls_ms": 8.7,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 1,
+      "link": "https://t.me/proxy?server=192.129.251.229&port=8443&secret=ee508e87b14cfc17b184ac69be366278837777772e636c6f756474762e627a"
+    },
+    {
+      "server": "156.229.160.116",
+      "port": 5203,
+      "secret": "eea09f796ed6891c5b7afb9d9019e9a350617a7572652e6d6963726f736f66742e636f6d",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 21.2,
+      "connect_ms": 11.9,
+      "tls_ms": 9.3,
       "success_rate": 1.0,
       "samples": 2,
       "error": "",
       "rank": 2,
-      "link": "https://t.me/proxy?server=192.129.251.229&port=8443&secret=ee508e87b14cfc17b184ac69be366278837777772e636c6f756474762e627a"
+      "link": "https://t.me/proxy?server=156.229.160.116&port=5203&secret=eea09f796ed6891c5b7afb9d9019e9a350617a7572652e6d6963726f736f66742e636f6d"
     },
     {
       "server": "198.44.56.46",
@@ -62,9 +62,9 @@
       "alive": true,
       "verified": true,
       "mode": "faketls",
-      "latency_ms": 76.6,
-      "connect_ms": 30.0,
-      "tls_ms": 46.6,
+      "latency_ms": 36.1,
+      "connect_ms": 10.1,
+      "tls_ms": 26.1,
       "success_rate": 1.0,
       "samples": 2,
       "error": "",
@@ -81,9 +81,9 @@
       "alive": true,
       "verified": true,
       "mode": "faketls",
-      "latency_ms": 95.8,
-      "connect_ms": 33.3,
-      "tls_ms": 62.5,
+      "latency_ms": 55.0,
+      "connect_ms": 18.8,
+      "tls_ms": 36.2,
       "success_rate": 1.0,
       "samples": 2,
       "error": "",
@@ -100,9 +100,9 @@
       "alive": true,
       "verified": true,
       "mode": "faketls",
-      "latency_ms": 118.8,
-      "connect_ms": 52.3,
-      "tls_ms": 66.4,
+      "latency_ms": 100.9,
+      "connect_ms": 45.8,
+      "tls_ms": 55.1,
       "success_rate": 1.0,
       "samples": 2,
       "error": "",
@@ -119,52 +119,14 @@
       "alive": true,
       "verified": true,
       "mode": "faketls",
-      "latency_ms": 133.9,
-      "connect_ms": 66.9,
-      "tls_ms": 66.9,
+      "latency_ms": 138.1,
+      "connect_ms": 70.3,
+      "tls_ms": 67.8,
       "success_rate": 1.0,
       "samples": 2,
       "error": "",
       "rank": 6,
       "link": "https://t.me/proxy?server=217.28.130.54&port=8443&secret=ee5d7ca45e8a114f2ab9a5322eb65027e87777772e74616f7374616e642e636f6d"
-    },
-    {
-      "server": "153.121.37.187",
-      "port": 443,
-      "secret": "ee7dde448990ba7ed66a9dc8435cbecbb27777772e6d6963726f736f66742e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 212.3,
-      "connect_ms": 98.2,
-      "tls_ms": 114.0,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 7,
-      "link": "https://t.me/proxy?server=153.121.37.187&port=443&secret=ee7dde448990ba7ed66a9dc8435cbecbb27777772e6d6963726f736f66742e636f6d"
-    },
-    {
-      "server": "43.201.116.188",
-      "port": 443,
-      "secret": "ee39d6ba5870ff4ed3c12fe8d884ffd7a2617a7572652e6d6963726f736f66742e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 250.8,
-      "connect_ms": 125.6,
-      "tls_ms": 125.2,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 8,
-      "link": "https://t.me/proxy?server=43.201.116.188&port=443&secret=ee39d6ba5870ff4ed3c12fe8d884ffd7a2617a7572652e6d6963726f736f66742e636f6d"
     },
     {
       "server": "18.203.83.89",
@@ -176,128 +138,33 @@
       "alive": true,
       "verified": true,
       "mode": "faketls",
-      "latency_ms": 270.2,
-      "connect_ms": 135.0,
-      "tls_ms": 135.2,
+      "latency_ms": 233.3,
+      "connect_ms": 116.6,
+      "tls_ms": 116.8,
       "success_rate": 1.0,
       "samples": 2,
       "error": "",
-      "rank": 9,
+      "rank": 7,
       "link": "https://t.me/proxy?server=18.203.83.89&port=49006&secret=ee71930045b72061b0f735dd53cffa23637777772e706c61792e676f6f676c652e636f6d"
     },
     {
-      "server": "82.27.116.156",
-      "port": 8888,
-      "secret": "ee6c3a5ebbbcd7ace6a7b1db29e63cba617777772e6d6963726f736f66742e636f6d",
+      "server": "153.121.37.187",
+      "port": 443,
+      "secret": "ee7dde448990ba7ed66a9dc8435cbecbb27777772e6d6963726f736f66742e636f6d",
       "sources": [
         "tgmtproxy"
       ],
       "alive": true,
       "verified": true,
       "mode": "faketls",
-      "latency_ms": 276.1,
-      "connect_ms": 137.8,
-      "tls_ms": 138.3,
+      "latency_ms": 237.4,
+      "connect_ms": 108.2,
+      "tls_ms": 129.2,
       "success_rate": 1.0,
       "samples": 2,
       "error": "",
-      "rank": 10,
-      "link": "https://t.me/proxy?server=82.27.116.156&port=8888&secret=ee6c3a5ebbbcd7ace6a7b1db29e63cba617777772e6d6963726f736f66742e636f6d"
-    },
-    {
-      "server": "82.27.116.165",
-      "port": 7777,
-      "secret": "ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 276.6,
-      "connect_ms": 138.2,
-      "tls_ms": 138.4,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 11,
-      "link": "https://t.me/proxy?server=82.27.116.165&port=7777&secret=ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d"
-    },
-    {
-      "server": "82.27.116.170",
-      "port": 7777,
-      "secret": "ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 277.0,
-      "connect_ms": 138.1,
-      "tls_ms": 138.9,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 12,
-      "link": "https://t.me/proxy?server=82.27.116.170&port=7777&secret=ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d"
-    },
-    {
-      "server": "82.27.116.168",
-      "port": 7777,
-      "secret": "ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 277.6,
-      "connect_ms": 138.8,
-      "tls_ms": 138.7,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 13,
-      "link": "https://t.me/proxy?server=82.27.116.168&port=7777&secret=ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d"
-    },
-    {
-      "server": "82.27.116.163",
-      "port": 7777,
-      "secret": "ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 277.8,
-      "connect_ms": 138.9,
-      "tls_ms": 138.9,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 14,
-      "link": "https://t.me/proxy?server=82.27.116.163&port=7777&secret=ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d"
-    },
-    {
-      "server": "154.36.166.182",
-      "port": 55194,
-      "secret": "eecead443f766c16401a3f1b44cdd74a817777772e636c6f7564666c6172652e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 279.1,
-      "connect_ms": 138.5,
-      "tls_ms": 140.6,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 15,
-      "link": "https://t.me/proxy?server=154.36.166.182&port=55194&secret=eecead443f766c16401a3f1b44cdd74a817777772e636c6f7564666c6172652e636f6d"
+      "rank": 8,
+      "link": "https://t.me/proxy?server=153.121.37.187&port=443&secret=ee7dde448990ba7ed66a9dc8435cbecbb27777772e6d6963726f736f66742e636f6d"
     },
     {
       "server": "185.99.135.31",
@@ -309,128 +176,14 @@
       "alive": true,
       "verified": true,
       "mode": "faketls",
-      "latency_ms": 283.8,
-      "connect_ms": 141.2,
-      "tls_ms": 142.6,
+      "latency_ms": 262.0,
+      "connect_ms": 130.4,
+      "tls_ms": 131.6,
       "success_rate": 1.0,
       "samples": 2,
       "error": "",
-      "rank": 16,
+      "rank": 9,
       "link": "https://t.me/proxy?server=185.99.135.31&port=4430&secret=ee6f5287d83bff30ca701993886bb4acd67777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "209.248.31.139",
-      "port": 443,
-      "secret": "ee7e9582d4451bdfb04259dbf6ae12a7a57777772e6d6963726f736f66742e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 285.6,
-      "connect_ms": 140.5,
-      "tls_ms": 145.2,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 17,
-      "link": "https://t.me/proxy?server=209.248.31.139&port=443&secret=ee7e9582d4451bdfb04259dbf6ae12a7a57777772e6d6963726f736f66742e636f6d"
-    },
-    {
-      "server": "209.248.31.18",
-      "port": 443,
-      "secret": "ee1744201f12b3398698ac6345e065d21f7777772e6d6963726f736f66742e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 286.6,
-      "connect_ms": 140.8,
-      "tls_ms": 145.9,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 18,
-      "link": "https://t.me/proxy?server=209.248.31.18&port=443&secret=ee1744201f12b3398698ac6345e065d21f7777772e6d6963726f736f66742e636f6d"
-    },
-    {
-      "server": "209.248.31.141",
-      "port": 443,
-      "secret": "eedd5cd5444d89c19afc998e62372eae407777772e6d6963726f736f66742e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 287.9,
-      "connect_ms": 141.1,
-      "tls_ms": 146.9,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 19,
-      "link": "https://t.me/proxy?server=209.248.31.141&port=443&secret=eedd5cd5444d89c19afc998e62372eae407777772e6d6963726f736f66742e636f6d"
-    },
-    {
-      "server": "51.158.213.119",
-      "port": 443,
-      "secret": "ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 289.3,
-      "connect_ms": 137.6,
-      "tls_ms": 151.7,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 20,
-      "link": "https://t.me/proxy?server=51.158.213.119&port=443&secret=ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d"
-    },
-    {
-      "server": "37.114.37.93",
-      "port": 443,
-      "secret": "ee100bf723c989ac93cf96a44e108fe87e6769746875622e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 289.9,
-      "connect_ms": 145.4,
-      "tls_ms": 144.6,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 21,
-      "link": "https://t.me/proxy?server=37.114.37.93&port=443&secret=ee100bf723c989ac93cf96a44e108fe87e6769746875622e636f6d"
-    },
-    {
-      "server": "201.51.25.214",
-      "port": 443,
-      "secret": "eeaefff5eff19784d7ccdc3da4e3f746f572323438302e7275",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 290.3,
-      "connect_ms": 137.9,
-      "tls_ms": 152.4,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 22,
-      "link": "https://t.me/proxy?server=201.51.25.214&port=443&secret=eeaefff5eff19784d7ccdc3da4e3f746f572323438302e7275"
     },
     {
       "server": "85.93.6.151",
@@ -442,71 +195,33 @@
       "alive": true,
       "verified": true,
       "mode": "faketls",
-      "latency_ms": 291.0,
-      "connect_ms": 145.7,
-      "tls_ms": 145.2,
+      "latency_ms": 266.1,
+      "connect_ms": 133.0,
+      "tls_ms": 133.1,
       "success_rate": 1.0,
       "samples": 2,
       "error": "",
-      "rank": 23,
+      "rank": 10,
       "link": "https://t.me/proxy?server=85.93.6.151&port=443&secret=eebaed438d54fe5055290134740fe38b467777772e6769746875622e636f6d"
     },
     {
-      "server": "109.70.74.120",
-      "port": 8882,
-      "secret": "eea46ad9a195755aa9285cd421a93ccaae7777772e636c6f7564666c6172652e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 293.6,
-      "connect_ms": 147.2,
-      "tls_ms": 146.5,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 24,
-      "link": "https://t.me/proxy?server=109.70.74.120&port=8882&secret=eea46ad9a195755aa9285cd421a93ccaae7777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "87.248.129.221",
+      "server": "37.114.37.93",
       "port": 443,
-      "secret": "ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
+      "secret": "ee100bf723c989ac93cf96a44e108fe87e6769746875622e636f6d",
       "sources": [
         "tgmtproxy"
       ],
       "alive": true,
       "verified": true,
       "mode": "faketls",
-      "latency_ms": 294.4,
-      "connect_ms": 147.1,
-      "tls_ms": 147.3,
+      "latency_ms": 268.1,
+      "connect_ms": 134.5,
+      "tls_ms": 133.6,
       "success_rate": 1.0,
       "samples": 2,
       "error": "",
-      "rank": 25,
-      "link": "https://t.me/proxy?server=87.248.129.221&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d"
-    },
-    {
-      "server": "77.68.127.249",
-      "port": 443,
-      "secret": "eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 295.8,
-      "connect_ms": 141.4,
-      "tls_ms": 154.4,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 26,
-      "link": "https://t.me/proxy?server=77.68.127.249&port=443&secret=eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267"
+      "rank": 11,
+      "link": "https://t.me/proxy?server=37.114.37.93&port=443&secret=ee100bf723c989ac93cf96a44e108fe87e6769746875622e636f6d"
     },
     {
       "server": "146.103.57.52",
@@ -518,17 +233,17 @@
       "alive": true,
       "verified": true,
       "mode": "faketls",
-      "latency_ms": 296.2,
-      "connect_ms": 147.9,
-      "tls_ms": 148.4,
+      "latency_ms": 268.4,
+      "connect_ms": 134.4,
+      "tls_ms": 134.1,
       "success_rate": 1.0,
       "samples": 2,
       "error": "",
-      "rank": 27,
+      "rank": 12,
       "link": "https://t.me/proxy?server=146.103.57.52&port=443&secret=ee3f3029ccbc44a2e45ed7c195017c1dae617a7572652e6d6963726f736f66742e636f6d"
     },
     {
-      "server": "87.248.129.196",
+      "server": "87.248.129.221",
       "port": 443,
       "secret": "ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
       "sources": [
@@ -537,52 +252,14 @@
       "alive": true,
       "verified": true,
       "mode": "faketls",
-      "latency_ms": 297.2,
-      "connect_ms": 148.3,
-      "tls_ms": 148.9,
+      "latency_ms": 268.9,
+      "connect_ms": 134.2,
+      "tls_ms": 134.7,
       "success_rate": 1.0,
       "samples": 2,
       "error": "",
-      "rank": 28,
-      "link": "https://t.me/proxy?server=87.248.129.196&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d"
-    },
-    {
-      "server": "87.248.129.195",
-      "port": 443,
-      "secret": "ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 297.5,
-      "connect_ms": 148.6,
-      "tls_ms": 148.9,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 29,
-      "link": "https://t.me/proxy?server=87.248.129.195&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d"
-    },
-    {
-      "server": "85.17.89.193",
-      "port": 443,
-      "secret": "ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 298.1,
-      "connect_ms": 139.7,
-      "tls_ms": 158.5,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 30,
-      "link": "https://t.me/proxy?server=85.17.89.193&port=443&secret=ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d"
+      "rank": 13,
+      "link": "https://t.me/proxy?server=87.248.129.221&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d"
     },
     {
       "server": "87.248.129.190",
@@ -594,52 +271,14 @@
       "alive": true,
       "verified": true,
       "mode": "faketls",
-      "latency_ms": 299.2,
-      "connect_ms": 149.6,
-      "tls_ms": 149.6,
+      "latency_ms": 269.1,
+      "connect_ms": 134.2,
+      "tls_ms": 134.9,
       "success_rate": 1.0,
       "samples": 2,
       "error": "",
-      "rank": 31,
+      "rank": 14,
       "link": "https://t.me/proxy?server=87.248.129.190&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d"
-    },
-    {
-      "server": "217.138.215.102",
-      "port": 443,
-      "secret": "ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 299.8,
-      "connect_ms": 143.7,
-      "tls_ms": 156.1,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 32,
-      "link": "https://t.me/proxy?server=217.138.215.102&port=443&secret=ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275"
-    },
-    {
-      "server": "85.133.200.243",
-      "port": 1234,
-      "secret": "ee1603010200010001fc030386e24c3add63646e2e79656b74616e65742e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 300.1,
-      "connect_ms": 150.2,
-      "tls_ms": 149.9,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 33,
-      "link": "https://t.me/proxy?server=85.133.200.243&port=1234&secret=ee1603010200010001fc030386e24c3add63646e2e79656b74616e65742e636f6d"
     },
     {
       "server": "87.248.129.201",
@@ -651,36 +290,17 @@
       "alive": true,
       "verified": true,
       "mode": "faketls",
-      "latency_ms": 300.4,
-      "connect_ms": 150.2,
-      "tls_ms": 150.2,
+      "latency_ms": 269.1,
+      "connect_ms": 134.5,
+      "tls_ms": 134.6,
       "success_rate": 1.0,
       "samples": 2,
       "error": "",
-      "rank": 34,
+      "rank": 15,
       "link": "https://t.me/proxy?server=87.248.129.201&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d"
     },
     {
-      "server": "79.137.196.223",
-      "port": 20443,
-      "secret": "ee19cebd24e6780701cc9839053c6da7677777772e636c6f7564666c6172652e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 300.8,
-      "connect_ms": 150.2,
-      "tls_ms": 150.5,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 35,
-      "link": "https://t.me/proxy?server=79.137.196.223&port=20443&secret=ee19cebd24e6780701cc9839053c6da7677777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "87.248.129.186",
+      "server": "87.248.129.195",
       "port": 443,
       "secret": "ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
       "sources": [
@@ -689,71 +309,128 @@
       "alive": true,
       "verified": true,
       "mode": "faketls",
-      "latency_ms": 300.9,
-      "connect_ms": 150.3,
-      "tls_ms": 150.6,
+      "latency_ms": 269.4,
+      "connect_ms": 134.4,
+      "tls_ms": 134.9,
       "success_rate": 1.0,
       "samples": 2,
       "error": "",
-      "rank": 36,
-      "link": "https://t.me/proxy?server=87.248.129.186&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d"
+      "rank": 16,
+      "link": "https://t.me/proxy?server=87.248.129.195&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d"
     },
     {
-      "server": "79.137.196.223",
-      "port": 8443,
-      "secret": "eeeeacd334a255675ccc880cb6b8c9caf07777772e636c6f7564666c6172652e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 301.4,
-      "connect_ms": 150.4,
-      "tls_ms": 150.9,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 37,
-      "link": "https://t.me/proxy?server=79.137.196.223&port=8443&secret=eeeeacd334a255675ccc880cb6b8c9caf07777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "79.137.196.223",
-      "port": 3443,
-      "secret": "eeee33159ebd0ee0dcafef811a9bc7c2ab8d7777772e636c6f7564666c6172652e636f6d",
-      "sources": [
-        "tgmtproxy"
-      ],
-      "alive": true,
-      "verified": true,
-      "mode": "faketls",
-      "latency_ms": 301.4,
-      "connect_ms": 150.3,
-      "tls_ms": 151.1,
-      "success_rate": 1.0,
-      "samples": 2,
-      "error": "",
-      "rank": 38,
-      "link": "https://t.me/proxy?server=79.137.196.223&port=3443&secret=eeee33159ebd0ee0dcafef811a9bc7c2ab8d7777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "156.9.34.65",
+      "server": "87.248.129.216",
       "port": 443,
-      "secret": "eecaab8aa7d969dbdb8a28fd187e52e26c312e66697870726963652e6f6e6c696e65",
+      "secret": "ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
       "sources": [
         "tgmtproxy"
       ],
       "alive": true,
       "verified": true,
       "mode": "faketls",
-      "latency_ms": 301.5,
-      "connect_ms": 143.1,
-      "tls_ms": 158.4,
+      "latency_ms": 269.6,
+      "connect_ms": 134.3,
+      "tls_ms": 135.2,
       "success_rate": 1.0,
       "samples": 2,
       "error": "",
-      "rank": 39,
-      "link": "https://t.me/proxy?server=156.9.34.65&port=443&secret=eecaab8aa7d969dbdb8a28fd187e52e26c312e66697870726963652e6f6e6c696e65"
+      "rank": 17,
+      "link": "https://t.me/proxy?server=87.248.129.216&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d"
+    },
+    {
+      "server": "109.70.74.120",
+      "port": 8882,
+      "secret": "eea46ad9a195755aa9285cd421a93ccaae7777772e636c6f7564666c6172652e636f6d",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 272.1,
+      "connect_ms": 136.3,
+      "tls_ms": 135.8,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 18,
+      "link": "https://t.me/proxy?server=109.70.74.120&port=8882&secret=eea46ad9a195755aa9285cd421a93ccaae7777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "91.107.130.215",
+      "port": 443,
+      "secret": "eee3392db8a0fd2fe0b5ffac1bcfc15ca06662692d70616e656c2e636c6f636c6f75642e6376",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 272.1,
+      "connect_ms": 135.7,
+      "tls_ms": 136.3,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 19,
+      "link": "https://t.me/proxy?server=91.107.130.215&port=443&secret=eee3392db8a0fd2fe0b5ffac1bcfc15ca06662692d70616e656c2e636c6f636c6f75642e6376"
+    },
+    {
+      "server": "43.201.116.188",
+      "port": 443,
+      "secret": "ee39d6ba5870ff4ed3c12fe8d884ffd7a2617a7572652e6d6963726f736f66742e636f6d",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 273.3,
+      "connect_ms": 136.9,
+      "tls_ms": 136.4,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 20,
+      "link": "https://t.me/proxy?server=43.201.116.188&port=443&secret=ee39d6ba5870ff4ed3c12fe8d884ffd7a2617a7572652e6d6963726f736f66742e636f6d"
+    },
+    {
+      "server": "51.158.213.119",
+      "port": 443,
+      "secret": "ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 273.7,
+      "connect_ms": 130.6,
+      "tls_ms": 143.1,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 21,
+      "link": "https://t.me/proxy?server=51.158.213.119&port=443&secret=ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d"
+    },
+    {
+      "server": "185.166.214.158",
+      "port": 8443,
+      "secret": "ee7df267fe48b21537dd516ef91256edf67777772e6170706c652e636f6d",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 274.1,
+      "connect_ms": 136.9,
+      "tls_ms": 137.2,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 22,
+      "link": "https://t.me/proxy?server=185.166.214.158&port=8443&secret=ee7df267fe48b21537dd516ef91256edf67777772e6170706c652e636f6d"
     },
     {
       "server": "176.57.69.182",
@@ -765,14 +442,337 @@
       "alive": true,
       "verified": true,
       "mode": "faketls",
-      "latency_ms": 302.1,
-      "connect_ms": 144.2,
-      "tls_ms": 157.9,
+      "latency_ms": 276.7,
+      "connect_ms": 130.8,
+      "tls_ms": 145.9,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 23,
+      "link": "https://t.me/proxy?server=176.57.69.182&port=53627&secret=ee42eb79c1df22d7be6de261ce63082a4d31632e7275"
+    },
+    {
+      "server": "201.51.25.214",
+      "port": 443,
+      "secret": "eeaefff5eff19784d7ccdc3da4e3f746f572323438302e7275",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 277.8,
+      "connect_ms": 129.8,
+      "tls_ms": 148.1,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 24,
+      "link": "https://t.me/proxy?server=201.51.25.214&port=443&secret=eeaefff5eff19784d7ccdc3da4e3f746f572323438302e7275"
+    },
+    {
+      "server": "85.17.89.193",
+      "port": 443,
+      "secret": "ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 278.0,
+      "connect_ms": 130.2,
+      "tls_ms": 147.9,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 25,
+      "link": "https://t.me/proxy?server=85.17.89.193&port=443&secret=ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d"
+    },
+    {
+      "server": "82.39.154.188",
+      "port": 8880,
+      "secret": "eef706629a776e7fda0a10e5cceaecb5007777772e676f6f676c652e636f6d",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 278.4,
+      "connect_ms": 131.4,
+      "tls_ms": 146.9,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 26,
+      "link": "https://t.me/proxy?server=82.39.154.188&port=8880&secret=eef706629a776e7fda0a10e5cceaecb5007777772e676f6f676c652e636f6d"
+    },
+    {
+      "server": "217.138.215.102",
+      "port": 443,
+      "secret": "ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 279.1,
+      "connect_ms": 132.2,
+      "tls_ms": 147.0,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 27,
+      "link": "https://t.me/proxy?server=217.138.215.102&port=443&secret=ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275"
+    },
+    {
+      "server": "190.2.144.63",
+      "port": 443,
+      "secret": "eea3c15217ac9f487f3a9c2a1cab661ebb7777772e676f6f676c652e636f6d",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 279.5,
+      "connect_ms": 131.7,
+      "tls_ms": 147.9,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 28,
+      "link": "https://t.me/proxy?server=190.2.144.63&port=443&secret=eea3c15217ac9f487f3a9c2a1cab661ebb7777772e676f6f676c652e636f6d"
+    },
+    {
+      "server": "156.9.34.65",
+      "port": 443,
+      "secret": "eecaab8aa7d969dbdb8a28fd187e52e26c312e66697870726963652e6f6e6c696e65",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 280.2,
+      "connect_ms": 133.2,
+      "tls_ms": 147.0,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 29,
+      "link": "https://t.me/proxy?server=156.9.34.65&port=443&secret=eecaab8aa7d969dbdb8a28fd187e52e26c312e66697870726963652e6f6e6c696e65"
+    },
+    {
+      "server": "139.162.185.240",
+      "port": 443,
+      "secret": "ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 280.6,
+      "connect_ms": 133.2,
+      "tls_ms": 147.4,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 30,
+      "link": "https://t.me/proxy?server=139.162.185.240&port=443&secret=ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f"
+    },
+    {
+      "server": "31.77.57.248",
+      "port": 443,
+      "secret": "ee68e32015794244550fdc96f22d6f8fd07777772e6d6963726f736f66742e636f6d",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 285.8,
+      "connect_ms": 131.9,
+      "tls_ms": 153.8,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 31,
+      "link": "https://t.me/proxy?server=31.77.57.248&port=443&secret=ee68e32015794244550fdc96f22d6f8fd07777772e6d6963726f736f66742e636f6d"
+    },
+    {
+      "server": "95.179.255.101",
+      "port": 443,
+      "secret": "ee7a6047adf345e77b0fcb75c92485211a7777772e6d6f7a696c6c612e6f7267",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 286.2,
+      "connect_ms": 136.6,
+      "tls_ms": 149.7,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 32,
+      "link": "https://t.me/proxy?server=95.179.255.101&port=443&secret=ee7a6047adf345e77b0fcb75c92485211a7777772e6d6f7a696c6c612e6f7267"
+    },
+    {
+      "server": "176.117.107.133",
+      "port": 1234,
+      "secret": "ee20182e8e660ce8e39abce96b28b671d27777772e636c6f7564666c6172652e636f6d",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 290.7,
+      "connect_ms": 144.8,
+      "tls_ms": 145.9,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 33,
+      "link": "https://t.me/proxy?server=176.117.107.133&port=1234&secret=ee20182e8e660ce8e39abce96b28b671d27777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "159.195.59.51",
+      "port": 443,
+      "secret": "eeec0d71275a60debd49a67b368a793810706574726f766963682e7275",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 291.2,
+      "connect_ms": 136.9,
+      "tls_ms": 154.3,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 34,
+      "link": "https://t.me/proxy?server=159.195.59.51&port=443&secret=eeec0d71275a60debd49a67b368a793810706574726f766963682e7275"
+    },
+    {
+      "server": "13.140.208.52",
+      "port": 8443,
+      "secret": "eef84c24eeb7071949f2322e46382f702c636c6f7564666c6172652e636f6d",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 291.9,
+      "connect_ms": 143.2,
+      "tls_ms": 148.8,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 35,
+      "link": "https://t.me/proxy?server=13.140.208.52&port=8443&secret=eef84c24eeb7071949f2322e46382f702c636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "2.26.76.109",
+      "port": 3443,
+      "secret": "eeca183721155e2e599158bf934192f2fd326769732e7275",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 292.9,
+      "connect_ms": 140.2,
+      "tls_ms": 152.6,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 36,
+      "link": "https://t.me/proxy?server=2.26.76.109&port=3443&secret=eeca183721155e2e599158bf934192f2fd326769732e7275"
+    },
+    {
+      "server": "176.117.107.196",
+      "port": 443,
+      "secret": "ee6528b1a30d6bc81e6251f2b43a0a18537570646174652e6d6963726f736f66742e636f6d",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 294.3,
+      "connect_ms": 147.2,
+      "tls_ms": 147.1,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 37,
+      "link": "https://t.me/proxy?server=176.117.107.196&port=443&secret=ee6528b1a30d6bc81e6251f2b43a0a18537570646174652e6d6963726f736f66742e636f6d"
+    },
+    {
+      "server": "45.135.194.205",
+      "port": 443,
+      "secret": "ee4347de800ff0b23f8e88f2336f331d187777772e676f6f676c652e636f6d",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 295.9,
+      "connect_ms": 147.6,
+      "tls_ms": 148.4,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 38,
+      "link": "https://t.me/proxy?server=45.135.194.205&port=443&secret=ee4347de800ff0b23f8e88f2336f331d187777772e676f6f676c652e636f6d"
+    },
+    {
+      "server": "45.67.217.181",
+      "port": 443,
+      "secret": "ee3b9d9072bf6fde24084b8f73fc2a13c97777772e636c6f7564666c6172652e636f6d",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 296.4,
+      "connect_ms": 139.3,
+      "tls_ms": 157.1,
+      "success_rate": 1.0,
+      "samples": 2,
+      "error": "",
+      "rank": 39,
+      "link": "https://t.me/proxy?server=45.67.217.181&port=443&secret=ee3b9d9072bf6fde24084b8f73fc2a13c97777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "82.27.77.179",
+      "port": 25337,
+      "secret": "eeb575b114ecc83d36fac88d1428c573d27777772e73616d73756e672e636f6d",
+      "sources": [
+        "tgmtproxy"
+      ],
+      "alive": true,
+      "verified": true,
+      "mode": "faketls",
+      "latency_ms": 296.5,
+      "connect_ms": 141.5,
+      "tls_ms": 155.0,
       "success_rate": 1.0,
       "samples": 2,
       "error": "",
       "rank": 40,
-      "link": "https://t.me/proxy?server=176.57.69.182&port=53627&secret=ee42eb79c1df22d7be6de261ce63082a4d31632e7275"
+      "link": "https://t.me/proxy?server=82.27.77.179&port=25337&secret=eeb575b114ecc83d36fac88d1428c573d27777772e73616d73756e672e636f6d"
     }
   ]
 }
